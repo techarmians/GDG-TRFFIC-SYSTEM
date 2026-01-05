@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Traffic & Emergency Corridor – Chennai Pilot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🚦 Smart Traffic & Emergency Corridor System</h2>
+  <p>Chennai City – Pilot Project | Tech Army</p>
+</header>
+
+<!-- LEGEND / INFO -->
+<div class="info-panel">
+  <span>🔴 Heavy Traffic</span>
+  <span>🟡 Moderate Traffic</span>
+  <span>🟢 Low Traffic</span>
+  <span>🟩 Emergency Corridor</span>
+  <span>🔵 Normal Route</span>
+  <span id="last-update"></span>
+</div>
+
+<!-- CONTROLS -->
+<div class="controls">
+  <input id="source" placeholder="Source (e.g. ANNA NAGAR)">
+  <input id="destination" placeholder="Destination (e.g. MARINA BEACH)">
+  <button onclick="calculateRoute()">Show Routes</button>
+  <button class="emg-on" onclick="enableEmergency()">Emergency ON</button>
+  <button class="emg-off" onclick="disableEmergency()">Emergency OFF</button>
+</div>
+
+<div id="distance-output"></div>
+
+<div id="map"></div>
+
+<footer>
+  <p>📧 Contact: techarmy885@gmail.com</p>
+  <p>Traffic visualization & routing are simulated for MVP demonstration.</p>
+</footer>
+
+<script src="script.js"></script>
+<script
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA8GKH3hX1GW8pMhzQ93ydU3MsLRDYV4Lg&callback=initMap"
+  async defer>
+</script>
+
+</body>
+</html>

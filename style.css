@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+header {
+  background: #1a73e8;
+  color: white;
+  padding: 10px;
+}
+
+.info-panel {
+  background: #eef2f5;
+  padding: 8px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+}
+
+.controls {
+  margin: 10px;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 3px;
+  cursor: pointer;
+}
+
+.emg-on {
+  background: green;
+  color: white;
+}
+
+.emg-off {
+  background: gray;
+  color: white;
+}
+
+#distance-output {
+  font-weight: bold;
+  margin: 10px;
+}
+
+#map {
+  width: 100%;
+  height: 75vh;
+}
+
+footer {
+  background: #eef2f5;
+  padding: 8px;
+  font-size: 13px;
+}
